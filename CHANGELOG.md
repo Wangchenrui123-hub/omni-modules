@@ -1,5 +1,12 @@
 # 版本记录
 
+## v3.0
+
+- 客户端拆分老系统与新系统双版本：`omni_legacy_api21.apk`（API 21，Android 5.0–7.1）与 `omni_modern_api34.apk`（API 34，Android 8.0+）
+- 双版本均完成 JAR v1 + APK Signature Scheme v2 双签名，摘要与 RSA 签名验证通过
+- 纯 DEX 实现，单包覆盖 armeabi-v7a（32 位 ARM）、arm64-v8a（64 位 ARM64）、x86（32 位）、x86_64（64 位），附 `apk/ABI.md`
+- 批量将可下载模块安装包收录进自有仓库 `modules/`，索引条目与仓库内安装包一一绑定，继续零外链
+
 ## v2.2
 
 - 品牌更名为 OMNI · 全球模块总库，仓库更名为 omni-modules
