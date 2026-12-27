@@ -31,14 +31,17 @@
 - `index.html` — 单文件响应式索引站（GitHub Pages 入口）
 - `modules.json` — 全量模块索引（含热度、排名、风险评级）
 - `manifest.json` — 版本、时间与统计
-- `apk/omni_modules.apk` — Android 客户端
-- `modules/` — 托管于本仓库的中文模块安装包
+- `apk/omni_legacy_api21.apk` — 老系统客户端（Android 5.0–7.1，API 21）
+- `apk/omni_modern_api34.apk` — 新系统客户端（Android 8.0+，API 34）
+- `apk/omni_modules.apk` — 默认客户端入口（等同老系统版）
+- `apk/ABI.md` — 双版本与 CPU 架构（ARM32 / ARM64 / x86 / x86_64）说明
+- `modules/` — 托管于本仓库的模块安装包，与索引条目一一绑定
 - `GUIDE.md` — 使用说明与风险评估说明
 - `CHANGELOG.md` — 版本记录
 
 ## 使用
 
-打开本仓库 GitHub Pages，或安装 `apk/omni_modules.apk`。客户端默认从本仓库读取 `modules.json`，可在设置中同步最新索引。
+打开本仓库 GitHub Pages，或按系统版本安装对应客户端：老机选 `omni_legacy_api21.apk`，新机选 `omni_modern_api34.apk`。两个版本均为纯 DEX，跨 armeabi-v7a / arm64-v8a / x86 / x86_64 全架构通用。客户端默认从本仓库读取 `modules.json`，可在设置中同步最新索引。
 
 ---
 
