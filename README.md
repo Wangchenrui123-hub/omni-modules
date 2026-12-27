@@ -48,7 +48,12 @@
 
 ## 使用
 
-打开本仓库 GitHub Pages，或按系统版本安装对应客户端：老机选 `omni_legacy_api21.apk`，新机选 `omni_modern_api34.apk`。两个版本均为纯 DEX，跨 armeabi-v7a / arm64-v8a / x86 / x86_64 全架构通用。客户端默认从本仓库读取 `modules.json`，可在设置中同步最新索引。
+打开本仓库 GitHub Pages，或按系统版本安装对应客户端：老机选 `omni_legacy_api21.apk`，新机选 `omni_modern_api34.apk`。两个版本均为纯 DEX，跨 armeabi-v7a / arm64-v8a / x86 / x86_64 全架构通用。客户端默认读取内嵌的轻量软件包列表与简介，可在设置中同步 `data/catalog.json`。
+
+## 分支
+
+- `gh-pages` — 轻量站点源（仅页面、索引、配置与客户端，供 Pages 快速构建）
+- `main` — 完整仓库，含 `modules/` 下全部模块安装包；客户端下载直链指向 `main/modules/`
 
 ---
 
