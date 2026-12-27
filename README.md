@@ -28,8 +28,15 @@
 
 ## 目录
 
-- `index.html` — 单文件响应式索引站（GitHub Pages 入口）
-- `modules.json` — 全量模块索引（含热度、排名、风险评级）
+- `index.html` — 响应式索引站（GitHub Pages 入口，仅内嵌轻量软件包列表与简介）
+- `data/catalog.json` — 轻量软件包目录（id、名称、简介、热度、排名、分支、风险、安装包文件名）
+- `data/brief/` — 按 Xposed / LSPosed / Magisk 分支的简介分片
+- `data/ranking/` — 热度 TOP100、低风险精选、自有安装包榜单
+- `data/categories/` — 按分类的轻量索引分片
+- `data/meta.ini` — 统计与索引体积元信息
+- `config/omni.ini` — 客户端与主程序配置（版本、源、主题、ABI、版本映射）
+- `config/categories.ini` / `config/branches.ini` — 分类与分支统计
+- `modules.json` — 全量模块索引（含热度、排名、风险评级与安装包文件名）
 - `manifest.json` — 版本、时间与统计
 - `apk/omni_legacy_api21.apk` — 老系统客户端（Android 5.0–7.1，API 21）
 - `apk/omni_modern_api34.apk` — 新系统客户端（Android 8.0+，API 34）

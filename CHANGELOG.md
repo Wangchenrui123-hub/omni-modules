@@ -1,5 +1,13 @@
 # 版本记录
 
+## v3.1
+
+- 客户端改为轻量读取：仅内嵌软件包列表与一句话简介（428KB，较完整索引减少约 43%），不再一次性载入全量字段
+- 新增下载进度条：实时显示文件名、百分比与已下载字节，完成后提示
+- 新增 `Bridge.read()` 原生文件读取桥接，配合设备端 `dl_fetch.sh` 每 0.3 秒写进度状态
+- 仓库新增嵌套目录与多格式数据：`data/catalog.json`、`data/brief/`、`data/ranking/`、`data/categories/`、`data/meta.ini`、`config/omni.ini`、`config/categories.ini`、`config/branches.ini`
+- 完整 `modules.json` 附加 `f` 安装包文件名字段，便于程序直接拼接自有下载地址
+
 ## v3.0
 
 - 客户端拆分老系统与新系统双版本：`omni_legacy_api21.apk`（API 21，Android 5.0–7.1）与 `omni_modern_api34.apk`（API 34，Android 8.0+）
